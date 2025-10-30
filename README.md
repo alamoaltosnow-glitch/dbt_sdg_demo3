@@ -1,1 +1,1 @@
-# dbt_sdg_demo3
+# dbt_sdg_demo2
