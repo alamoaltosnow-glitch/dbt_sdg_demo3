@@ -1,0 +1,6 @@
+version: 2
+models:
+  - name: auto_customer_view
+    description: "Auto View de CUSTOMER "
+  - name: auto_customer_view2
+    description: "Auto View de CUSTOMER "
