@@ -23,10 +23,12 @@ models:
       +database: DWH_SDG_DEMO
       +schema: DATA_MART
       +materialized: table
-    +meta:
-      raw_vault_snapshots:
-        +database: DWH_SDG_DEMO
-        +schema: raw_vault_snapshots
+    raw_vault_snapshots:
+      +database: DWH_SDG_DEMO
+      +schema: raw_vault_snapshots
+    views:
+      +database: DWH_SDG_DEMO
+      +schema: PUBLIC
 
 #generate_schema_name: "{{ schema | trim }}"
 
